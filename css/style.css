@@ -1,0 +1,54 @@
+:root {
+  --theme-yellow: #f8ca29;
+  --theme-dark: #292929;
+  --theme-orange: #fa7e23;
+  --theme-light-grey: #f9f9f9;
+}
+.text-yellow {
+  color: var(--theme-yellow);
+}
+.text-darks {
+  color: var(--theme-dark);
+}
+.text-orange {
+  color: var(--theme-orange);
+}
+.text-grey {
+  color: var(--theme-light-grey);
+}
+
+.bg-yellow {
+  background: var(--theme-yellow);
+}
+.bg-darks {
+  background: var(--theme-dark);
+}
+.bg-orange {
+  background: var(--theme-orange);
+}
+.bg-grey {
+  background: var(--theme-light-grey);
+}
+
+.divider {
+  height: 100px;
+}
+
+/* Header Section Starts */
+
+/* Header Section Ends */
+
+/* Hero's Section Starts */
+.home {
+  background-image: url(../assets/images/hero-bg-image.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  
+}
+/* Hero's Section Ends */
+
+/* Services Section Starts */
+
+/* Services Section Ends */
