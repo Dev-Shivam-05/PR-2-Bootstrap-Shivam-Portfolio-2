@@ -120,7 +120,7 @@ header .navbar .nav-item:hover .nav-link {
 /* Portfolio Section Ends */
 
 /* Blog Section Starts */
-.blog-header {
+.blog {
   background-image: url(../assets/images/blog-bg-image);
   background-position: cover;
   background-size: cover;
